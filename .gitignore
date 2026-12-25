@@ -1,0 +1,11 @@
+# Артефакты сборки модуля ядра
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+.*.cmd
+*.save
+*.save.*
+*.swp
